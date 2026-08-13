@@ -1,0 +1,13 @@
+{
+  "total_customers": 1000000,
+  "high_risk": 60678,
+  "medium_risk": 745100,
+  "low_risk": 194222,
+  "overall_churn_rate_actual": 0.0992,
+  "mean_predicted_churn_probability": 0.4542,
+  "total_expected_revenue_at_risk": 38858767.53,
+  "high_risk_revenue_at_risk": 3877613.76,
+  "medium_risk_revenue_at_risk": 30746088.27,
+  "inference_rows_per_sec": 691338.0,
+  "inference_total_seconds": 1.446
+}

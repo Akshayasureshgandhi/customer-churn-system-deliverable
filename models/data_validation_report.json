@@ -1,0 +1,67 @@
+{
+  "shape": {
+    "rows": 1000000,
+    "columns": 43
+  },
+  "target_column": "churn",
+  "missing_values": {},
+  "duplicate_rows": 0,
+  "dtypes": {
+    "age": "int64",
+    "annual_income": "float64",
+    "dependents": "int64",
+    "tenure": "int64",
+    "senior_citizen": "int64",
+    "monthlycharges": "float64",
+    "totalcharges": "float64",
+    "num_services": "int64",
+    "has_phone_service": "int64",
+    "has_internet_service": "int64",
+    "has_online_security": "int64",
+    "has_online_backup": "int64",
+    "has_device_protection": "int64",
+    "has_tech_support": "int64",
+    "has_streaming_tv": "int64",
+    "has_streaming_movies": "int64",
+    "customer_satisfaction": "float64",
+    "num_complaints": "float64",
+    "num_service_calls": "int64",
+    "late_payments": "int64",
+    "avg_monthly_gb": "float64",
+    "days_since_last_interaction": "int64",
+    "credit_score": "float64",
+    "churn": "int64",
+    "charge_per_service": "float64",
+    "avg_charge_per_tenure": "float64",
+    "complaint_rate": "float64",
+    "services_bundle_count": "int64",
+    "gender_Male": "int64",
+    "gender_Other": "int64",
+    "education_college": "int64",
+    "education_high_school": "int64",
+    "education_master": "int64",
+    "education_phd": "int64",
+    "marital_status_married": "int64",
+    "marital_status_single": "int64",
+    "marital_status_widowed": "int64",
+    "contract_one_year": "int64",
+    "contract_two_year": "int64",
+    "payment_method_credit_card": "int64",
+    "payment_method_electronic_check": "int64",
+    "payment_method_mailed_check": "int64",
+    "paperless_billing_Yes": "int64"
+  },
+  "target_distribution": {
+    "0": {
+      "count": 900773,
+      "pct": 90.077
+    },
+    "1": {
+      "count": 99227,
+      "pct": 9.923
+    }
+  },
+  "imbalance_ratio": 9.078,
+  "infinite_values": {},
+  "zero_variance_features": []
+}

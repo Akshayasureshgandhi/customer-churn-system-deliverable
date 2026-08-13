@@ -1,0 +1,57 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+venv311/
+.venv/
+env/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+.streamlit/secrets.toml
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Python testing/cache
+# =========================
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Large datasets
+# =========================
+data/processed_churn.csv
+data/*.csv
+data/*.parquet
+
+# =========================
+# Generated ML data
+# =========================
+models/scored_customers.parquet
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db

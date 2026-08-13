@@ -1,0 +1,20 @@
+{
+  "Low": {
+    "customer_id": "CUST-0500801",
+    "churn_probability": 0.2551000118255615,
+    "revenue_at_risk": 15.57,
+    "recommended_action": "No immediate intervention -- continue regular engagement"
+  },
+  "Medium": {
+    "customer_id": "CUST-0499724",
+    "churn_probability": 0.4169999957084656,
+    "revenue_at_risk": 22.98,
+    "recommended_action": "Enroll in a targeted engagement campaign / offer"
+  },
+  "High": {
+    "customer_id": "CUST-0500463",
+    "churn_probability": 0.7709000110626221,
+    "revenue_at_risk": 92.55,
+    "recommended_action": "Offer a personalized discount or plan review"
+  }
+}
